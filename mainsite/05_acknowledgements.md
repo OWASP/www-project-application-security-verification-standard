@@ -80,6 +80,8 @@ Other reviewers and contributors
 Translators
 * Abbas Javan Jafari (Persian)
 * Sajjad Pourali (Persian)
+* [d2ogg](https://github.com/d2ogg) (Traditional Chinese, Taiwan)
+* [Henry Hu](https://github.com/ninedter) (Traditional Chinese, Taiwan)
 
 
 ### Version 2009
