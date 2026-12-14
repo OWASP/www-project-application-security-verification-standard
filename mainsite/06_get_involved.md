@@ -12,22 +12,6 @@ permalink: /get-involved/
 
 # Volunteer for the ASVS
 
-## Building the standard
+We always welcome volunteers who want to help shape the ASVS. The best way to get started is to join the discussion in the [ASVS GitHub issues](https://github.com/OWASP/ASVS/issues). Pick an issue that interests you and share your perspective, respond to an open question, or suggest clearer wording for a requirement. The [Contribution Guide](https://github.com/OWASP/ASVS/blob/master/CONTRIBUTING.md) explains how to contribute to the standard.
 
-We are always looking for people to help out with building the standards and discussing what should be in there.
-
-You can find information on contributing to the standard in the [Contribution Guide](https://github.com/OWASP/ASVS/blob/master/CONTRIBUTING.md).
-
-## Helping in other ways
-
-We are looking for volunteers to help with the following tasks. We are working on the ASVS all year around and you should expect to have to spend a few hours a week working on your tasks on average. Some of the tasks may be more intensive such as building scripts or GitHub actions.
-
-If any of these roles sound like a good fit for you, please get in touch! Students and non-tech people are welcome to apply, especially folks in the community who are trying to get into the security space but don't know how, as being involved in an OWASP project like this can provide valuable experience.
-
-The latest list of roles is here:
-
-[Public ASVS jobs board](https://docs.google.com/document/d/1VUgbA1xjwRaOL9o8SYQqoGGrFNNobmid_FGS-ELVAzA)
-
-You can submit your interest here:
-
-[Volunteer for the ASVS!](https://docs.google.com/forms/d/e/1FAIpQLSda9V7dJ6h-YVsVRogi1hJGlhDANZXdUUyk7XQuaPpscKv2Bg/viewform)
+As you get to know the project and contribute regularly, there may be opportunities to take on more responsibility, including a formal project role. If you have a specific contribution in mind that you’d like to discuss directly, feel free to contact the [project leads]({{ '/team/' | relative_url }}).
